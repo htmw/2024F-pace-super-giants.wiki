@@ -12,16 +12,16 @@ Your Project Description goes here.
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-pace-super-giants/raw/main/Photoes/deekshitha.jpeg" width="250"><br />Deekshitha Navuluri (Full Stack Developer)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-pace-super-giants/raw/main/Photoes/bhavya.jpeg" width="250"><br />Panguluri Bhaviya (Product Designer / Frontend Developer)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-pace-super-giants/raw/main/Photoes/phanindhr.jpeg" width="250"><br />Thota Phanindhr (Frontend Developer)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td> 
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-pace-super-giants/raw/main/Photoes/manoj.jpeg" width="250"><br />Manoj Kumar Ambavarapu (Scrum Master / Backend Developer)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-pace-super-giants/raw/main/Photoes/mahesh.jpeg" width="250"><br />Sandeboina Sai Mahesh (Machine Learning Engineer)</td>
   </tr>
 </table>
+
 
 ***
 
