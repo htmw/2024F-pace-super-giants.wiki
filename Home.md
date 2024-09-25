@@ -34,25 +34,52 @@ An overview of how you are going to implement this project goes here
 
 ### Languages and Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
+<!-- TypeScript -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="120" height="120"/>&nbsp;
+
+<!-- Python -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>&nbsp;
+
+<!-- NoSQL (MongoDB) -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="MongoDB" width="120" height="120"/>&nbsp;
+
+<!-- ReactJS -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" title="ReactJS" alt="ReactJS" width="120" height="120"/>&nbsp;
+
+<!-- Node.js -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" title="Node.js" alt="Node.js" width="120" height="120"/>&nbsp;
+
+<!-- Flask -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" title="Flask" alt="Flask" width="120" height="120"/>&nbsp;
+
+<!-- Pytorch -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" title="Pytorch" alt="Pytorch" width="120" height="120"/>&nbsp;
+
+<!-- GitHub -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" title="GitHub" alt="GitHub" width="120" height="120"/>&nbsp;
+
+<!-- Trello -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain-wordmark.svg" title="Trello" alt="Trello" width="120" height="120"/>&nbsp;
+
+<!-- Azure -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original-wordmark.svg" title="Azure" alt="Azure" width="120" height="120"/>&nbsp;
+
+<!-- Slack -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" title="Slack" alt="Slack" width="120" height="120"/>&nbsp;
+
 
 For icons please refer - https://devicon.dev 
  
 ***
 
 
-## CS691 - Fall 2022 Deliverables
+## CS691 - Fall 2024 Deliverables
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]() 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-
-
-### Sprint Burndown Charts and Completed Tasks
-
-1. [Sprint 1 Completed Tasks]()
+1. [Watch Deliverable 0 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
+<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 ### Team Working Agreement
 
