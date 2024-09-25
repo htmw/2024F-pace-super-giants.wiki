@@ -8,7 +8,7 @@
 
 DineWise is an intelligent, AI-driven dining platform where one could get personalized menu recommendations and dynamically priced. Unlike conventional restaurants operating on a fixed menu with a static price, in DineWise, the dishes are suggested by machine learning algorithms based on customer preferences, and prices are dynamically altered in real time according to demand. This personalized approach helps boost customer satisfaction because people will get the kind of dinner they want. Revenue for restaurants also increases, along with operational efficiency, thereby making it a win-win situation for both the diner and the restaurateur.
 
-[View Project Description as PDF]() | <a id="raw-url" href="">Download Project Description as PDF</a>
+[View Project Description as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Project%20Description/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Project%20Description/Project%20Description.docx">Download Project Description as PDF</a>
 
 ***
 
@@ -81,12 +81,12 @@ For icons please refer - https://devicon.dev
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
+1. [Watch Deliverable 0 Presentation Video](https://youtu.be/smNutlqBozE) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/presentation%201.mp4">Download Deliverable 0 Presentation Video</a>
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 ### Retrospective
-1. [Watch Deliverable 0 Retrospective Video]() | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Retrospective%20Sprint%200.mp4">Download Deliverable 0 Retrospective Video</a>
+1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/gDawz8IsBdk?si=JgCqLwDMUYblc94E) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Retrospective%20Sprint%200.mp4">Download Deliverable 0 Retrospective Video</a>
 
 ### Team Working Agreement
 
