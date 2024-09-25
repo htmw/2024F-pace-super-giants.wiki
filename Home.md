@@ -1,10 +1,14 @@
 # Pace super gaints - Pace University Capstone Project
 
+[logo](https://github.com/htmw/2024F-pace-super-giants/blob/main/Dine%20Wise%20Logo.jpeg)
+
 ***
 
 ## Project Description
 
-Your Project Description goes here.
+DineWise is an intelligent, AI-driven dining platform where one could get personalized menu recommendations and dynamically priced. Unlike conventional restaurants operating on a fixed menu with a static price, in DineWise, the dishes are suggested by machine learning algorithms based on customer preferences, and prices are dynamically altered in real time according to demand. This personalized approach helps boost customer satisfaction because people will get the kind of dinner they want. Revenue for restaurants also increases, along with operational efficiency, thereby making it a win-win situation for both the diner and the restaurateur.
+
+[View Project Description as PDF]() | <a id="raw-url" href="">Download Project Description as PDF</a>
 
 ***
 
@@ -78,12 +82,15 @@ For icons please refer - https://devicon.dev
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 0 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
-<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+
+### Retrospective
+1. [Watch Deliverable 0 Retrospective Video]() | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Retrospective%20Sprint%200.mp4">Download Deliverable 0 Retrospective Video</a>
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Team%20Collaboration%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Team%20Collaboration%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
@@ -92,8 +99,8 @@ For icons please refer - https://devicon.dev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2024F-pace-super-giants/blob/main/personas/Personas%201.png)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2024F-pace-super-giants/blob/main/personas/Personas%202.png)
 <br/> 
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2024F-pace-super-giants/blob/main/personas/Personas%203.png)
