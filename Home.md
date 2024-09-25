@@ -1,6 +1,6 @@
 # Pace super gaints - Pace University Capstone Project
 
-[logo](https://github.com/htmw/2024F-pace-super-giants/blob/main/Dine%20Wise%20Logo.jpeg)
+![logo](https://github.com/htmw/2024F-pace-super-giants/blob/main/Dine%20Wise%20Logo.jpeg)
 
 ***
 
