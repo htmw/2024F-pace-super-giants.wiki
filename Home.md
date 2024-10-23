@@ -125,18 +125,16 @@ An overview of how you are going to implement this project goes here
 ### Presentations (Sprint Reviews)
 
 #### Sprint 0
-1. **Watch Deliverable 0 Presentation Video**: [YouTube Link](https://youtu.be/smNutlqBozE) | [Download Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/presentation%201.mp4)
-2. **Presentation Slides**:  
-   - [View as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pdf)  
-   - [Download as PowerPoint](https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pptx)
+1. [Watch Deliverable 0 Presentation Video](https://youtu.be/smNutlqBozE) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/presentation%201.mp4">Download Deliverable 0 Presentation Video</a>  
+1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pdf)  
+1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 #### Sprint 1
-1. **Watch Deliverable 1 Presentation Video**: [YouTube Link](#) | [Download Video from GitHub](#)
-2. **Presentation Slides**:  
-   - [View as PDF](#)  
-   - [Download as PowerPoint](#)
-3. **Demo**: [Watch Demo on YouTube](#) | [Download Demo from GitHub](#)
-4. **Source Code**: [Link to Sprint 1 Source Code](#)
+1. [Watch Deliverable 1 Presentation Video](#) | <a id="raw-url" href="#">Download Deliverable 1 Presentation Video</a>  
+1a. [View Deliverable 1 Presentation Slides as PDF](#)  
+1b. <a id="raw-url" href="#">Download Deliverable 1 Presentation Slides as PowerPoint</a>  
+1c. [Watch Demo on YouTube](#) | <a id="raw-url" href="#">Download Demo Video</a>  
+1d. [Link to Sprint 1 Source Code](#)
 
 ---
 
