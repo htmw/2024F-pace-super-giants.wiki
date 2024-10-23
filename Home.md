@@ -155,7 +155,7 @@ An overview of how you are going to implement this project goes here
 ### Sprint Planning
 
 #### Sprint 1 Planning (Recording)
-- [Watch Sprint 1 Planning Video on YouTube](#) | [Download Sprint 1 Planning Video from GitHub](#)
+- [Watch Sprint 1 Planning Video on YouTube](https://youtu.be/i_tey32wvsA?si=akDgI19-wZ3Wb_pw) | [Download Sprint 1 Planning Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/sprint%201%20planing%20vedio%20(1).mp4)
 
 ---
 
