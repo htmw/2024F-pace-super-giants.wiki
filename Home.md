@@ -122,28 +122,73 @@ An overview of how you are going to implement this project goes here
 
 ## CS691 - Fall 2024 Deliverables
 
-
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video](https://youtu.be/smNutlqBozE) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/presentation%201.mp4">Download Deliverable 0 Presentation Video</a>
-<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
-### Retrospective
-1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/gDawz8IsBdk?si=JgCqLwDMUYblc94E) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Retrospective%20Sprint%200.mp4">Download Deliverable 0 Retrospective Video</a>
+#### Sprint 0
+1. **Watch Deliverable 0 Presentation Video**: [YouTube Link](https://youtu.be/smNutlqBozE) | [Download Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/presentation%201.mp4)
+2. **Presentation Slides**:  
+   - [View as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pdf)  
+   - [Download as PowerPoint](https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pptx)
+
+#### Sprint 1
+1. **Watch Deliverable 1 Presentation Video**: [YouTube Link](#) | [Download Video from GitHub](#)
+2. **Presentation Slides**:  
+   - [View as PDF](#)  
+   - [Download as PowerPoint](#)
+3. **Demo**: [Watch Demo on YouTube](#) | [Download Demo from GitHub](#)
+4. **Source Code**: [Link to Sprint 1 Source Code](#)
+
+---
+
+### Sprint Burndown Charts and Completed Tasks
+
+#### Sprint 1 Burndown Chart and Completed Tasks
+- [Sprint 1 Burndown Chart](#) | [Completed Tasks](#)
+
+---
+
+### Sprint Planning
+
+#### Sprint 1 Planning (Recording)
+- [Watch Sprint 1 Planning Video on YouTube](#) | [Download Sprint 1 Planning Video from GitHub](#)
+
+---
+
+### Retrospectives
+
+#### Sprint 0 Retrospectives (Recording)
+- [Watch Sprint 0 Retrospective Video on YouTube](https://youtu.be/gDawz8IsBdk?si=JgCqLwDMUYblc94E) | [Download Retrospective Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Retrospective%20Sprint%200.mp4)
+
+#### Sprint 1 Retrospectives (Recording)
+- [Watch Sprint 1 Retrospective Video on YouTube](https://youtu.be/pLaIh-PFFF0?si=2oLc63ygzh1FjOrX) | [Download Retrospective Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Retrospective%20Sprint%200.mp4)
+
+---
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Team%20Collaboration%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Team%20Collaboration%20Agreement.docx">Download Team Working Agreement as Word Document</a>
+- [Team Working Agreement as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Team%20Collaboration%20Agreement.pdf) | [Download as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/Team%20Collaboration%20Agreement.docx)
 
+---
 
-***
+### Architecture Diagram
 
+#### Conceptual Diagram
+- [View Conceptual Architecture Diagram](#)
+
+#### Sequence Diagram
+- [View Sequence Diagram](#)
+
+---
 
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](https://github.com/htmw/2024F-pace-super-giants/blob/main/personas/Personas%201.png)
-<br/>
-[Persona 2](https://github.com/htmw/2024F-pace-super-giants/blob/main/personas/Personas%202.png)
-<br/> 
-[Persona 3](https://github.com/htmw/2024F-pace-super-giants/blob/main/personas/Personas%203.png)
+1. [Persona 1](https://github.com/htmw/2024F-pace-super-giants/blob/main/personas/Personas%201.png)
+2. [Persona 2](https://github.com/htmw/2024F-pace-super-giants/blob/main/personas/Personas%202.png)
+3. [Persona 3](https://github.com/htmw/2024F-pace-super-giants/blob/main/personas/Personas%203.png)
+
+---
+
+### User Stories w/ Acceptance Criteria
+
+- [View User Stories Spreadsheet as PDF](#) | [View User Stories Spreadsheet as Excel](#)
