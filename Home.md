@@ -1,8 +1,15 @@
 # Pace super gaints - Pace University Capstone Project
 
-![logo](https://github.com/htmw/2024F-pace-super-giants/blob/main/Dine%20Wise%20Logo.jpeg)
+![logo](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dine%20Wise%20Logo.jpeg)
 
 ***
+
+## Contact Us
+For any inquiries or further information, please contact us at:
+
+**Email:** [pacesupergiants@gmail.com](mailto:pacesupergiants@gmail.com)
+
+---
 
 ## Project Description
 
@@ -126,22 +133,22 @@ An overview of how you are going to implement this project goes here
 
 #### Sprint 0
 1. [Watch Deliverable 0 Presentation Video](https://youtu.be/smNutlqBozE) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/presentation%201.mp4">Download Deliverable 0 Presentation Video</a>  
-1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pdf)  
-1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/DineWise%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%200.pdf)  
+1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 #### Sprint 1
-1. [Watch Deliverable 1 Presentation Video](#) | <a id="raw-url" href="#">Download Deliverable 1 Presentation Video</a>  
-1a. [View Deliverable 1 Presentation Slides as PDF](#)  
-1b. <a id="raw-url" href="#">Download Deliverable 1 Presentation Slides as PowerPoint</a>  
-1c. [Watch Demo on YouTube](#) | <a id="raw-url" href="#">Download Demo Video</a>  
-1d. [Link to Sprint 1 Source Code](#)
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/enVwUZeqRLk?si=hAM-uH9IS5Bp7yyV) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise(Sprint-1)presentation.mp4">Download Deliverable 1 Presentation Video</a>  
+1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%201.pdf)  
+1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>  
+1c. [Watch Demo on YouTube](https://youtube.com/shorts/4nCY_V9HaDk?si=yypT0Jt0KkptHAc2) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Demo%20Sprint%201.mp4">Download Demo Video</a>  
+1d. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-pace-super-giants/tree/main/Code)
 
 ---
 
 ### Sprint Burndown Charts and Completed Tasks
 
 #### Sprint 1 Burndown Chart and Completed Tasks
-- [Sprint 1 Burndown Chart](#) | [Completed Tasks](#)
+- [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/burndown%20chart%20sprint%201.png) | [Completed Tasks](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Sprint%201%20story%20completed.pdf)
 
 ---
 
@@ -155,7 +162,7 @@ An overview of how you are going to implement this project goes here
 ### Retrospectives
 
 #### Sprint 0 Retrospectives (Recording)
-- [Watch Sprint 0 Retrospective Video on YouTube](https://youtu.be/gDawz8IsBdk?si=JgCqLwDMUYblc94E) | [Download Retrospective Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Retrospective%20Sprint%200.mp4)
+- [Watch Sprint 0 Retrospective Video on YouTube](https://youtu.be/gDawz8IsBdk?si=JgCqLwDMUYblc94E) | [Download Retrospective Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Retrospective%20Sprint%200.mp4)
 
 #### Sprint 1 Retrospectives (Recording)
 - [Watch Sprint 1 Retrospective Video on YouTube](https://youtu.be/pLaIh-PFFF0?si=2oLc63ygzh1FjOrX) | [Download Retrospective Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Retrospective%20Sprint%200.mp4)
@@ -164,19 +171,16 @@ An overview of how you are going to implement this project goes here
 
 ### Team Working Agreement
 
-- [Team Working Agreement as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Team%20Collaboration%20Agreement.pdf) | [Download as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/Team%20Collaboration%20Agreement.docx)
+- [Team Working Agreement as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Team%20Collaboration%20Agreement.pdf) | [Download as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Team%20Collaboration%20Agreement.docx)
 
 ---
 
 ### Architecture Diagram
 
-#### Conceptual Diagram
-- [View Conceptual Architecture Diagram](#)
+[Conceptual Architecture Diagram](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Architecture%20Diagram.jpg)| [Sequence Diagram](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Sequence%20Diagram.jpg)
 
-#### Sequence Diagram
-- [View Sequence Diagram](#)
+***
 
----
 
 ## Additional Project Artifacts
 
@@ -189,4 +193,7 @@ An overview of how you are going to implement this project goes here
 
 ### User Stories w/ Acceptance Criteria
 
-- [View User Stories Spreadsheet as PDF](#) | [View User Stories Spreadsheet as Excel](#)
+- [View User Stories Spreadsheet as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/User%20Stories%20and%20Acceptance%20Criteria%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/User%20Stories%20and%20Acceptance%20Criteria.xlsx">Download User Stories Spreadsheet as Excel Workbook</a>
+
+### Application Test Cases
+[View Test Cases PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf">Download Test Cases as Excel Workbook</a>
