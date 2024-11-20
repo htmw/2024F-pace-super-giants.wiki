@@ -145,8 +145,8 @@ An overview of how you are going to implement this project goes here
 
 #### Sprint 2
 1. [Watch Deliverable 2 Presentation Video](https://youtu.be/enVwUZeqRLk?si=hAM-uH9IS5Bp7yyV) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise(Sprint-1)presentation.mp4">Download Deliverable 2 Presentation Video</a>  
-1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%201.pdf)  
-1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%201.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>  
+1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%202.pdf)  
+1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%202%20(1).pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>  
 1c. [Watch Demo on YouTube](https://youtube.com/shorts/4nCY_V9HaDk?si=yypT0Jt0KkptHAc2) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Demo%20Sprint%201.mp4">Download Demo Video</a>  
 1d. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-pace-super-giants/tree/main/Code)
 
@@ -158,7 +158,7 @@ An overview of how you are going to implement this project goes here
 - [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/burndown%20chart%20sprint%201.png) | [Completed Tasks](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Sprint%201%20story%20completed.pdf)
 
 #### Sprint 2 Burndown Chart and Completed Tasks
-- [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/burndown%20chart%20sprint%201.png) | [Completed Tasks](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Sprint%201%20story%20completed.pdf)
+- [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Burndown%20chart%202.png) | [Completed Tasks](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Sprint%202%20completed.xlsx)
 
 ---
 
@@ -178,7 +178,7 @@ An overview of how you are going to implement this project goes here
 - [Watch Sprint 1 Retrospective Video on YouTube](https://youtu.be/pLaIh-PFFF0?si=2oLc63ygzh1FjOrX) | [Download Retrospective Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Retrospective%20Sprint%200.mp4)
 
 #### Sprint 2 Retrospectives (Recording)
-- [Watch Sprint 2 Retrospective Video on YouTube](https://youtu.be/pLaIh-PFFF0?si=2oLc63ygzh1FjOrX) | [Download Retrospective Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Retrospective%20Sprint%200.mp4)
+- [Watch Sprint 2 Retrospective Video on YouTube](https://youtu.be/qWLeBAPLVx4?si=IX8WSoNRe73z-yH-) | [Download Retrospective Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dine%20Wise%20(Retrospective%202).mp4)
 ---
 
 ### Team Working Agreement
@@ -208,6 +208,6 @@ An overview of how you are going to implement this project goes here
 - [View User Stories Spreadsheet as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/User%20Stories%20and%20Acceptance%20Criteria%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/User%20Stories%20and%20Acceptance%20Criteria.xlsx">Download User Stories Spreadsheet as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Test%20Cases%20Sprint%201.xlsx">Download Test Cases as Excel Workbook</a>
 
-[View Test Cases sprint 2 PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf">Download Test Cases sprint 2 as Excel Workbook</a>
+[View Test Cases sprint 2 PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Test%20Cases%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Test%20Cases%202.xlsx">Download Test Cases sprint 2 as Excel Workbook</a>
