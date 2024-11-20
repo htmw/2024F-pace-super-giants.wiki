@@ -144,10 +144,10 @@ An overview of how you are going to implement this project goes here
 1d. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-pace-super-giants/tree/main/Code)
 
 #### Sprint 2
-1. [Watch Deliverable 2 Presentation Video](https://youtu.be/enVwUZeqRLk?si=hAM-uH9IS5Bp7yyV) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise(Sprint-1)presentation.mp4">Download Deliverable 2 Presentation Video</a>  
+1. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=Bpyq-Emhzzg) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise%20sprint%202(ppt%20presentation).mp4">Download Deliverable 2 Presentation Video</a>  
 1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%202.pdf)  
 1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%202%20(1).pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>  
-1c. [Watch Demo on YouTube](https://youtube.com/shorts/4nCY_V9HaDk?si=yypT0Jt0KkptHAc2) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Demo%20Sprint%201.mp4">Download Demo Video</a>  
+1c. [Watch Demo on YouTube](https://youtu.be/CBfZ4fR1I5k?si=7GjiTsfSEPHT7O7m) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/demo%20video.mp4">Download Demo Video</a>  
 1d. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-pace-super-giants/tree/main/Code)
 
 ---
@@ -167,6 +167,8 @@ An overview of how you are going to implement this project goes here
 #### Sprint 1 Planning (Recording)
 - [Watch Sprint 1 Planning Video on YouTube](https://youtu.be/i_tey32wvsA?si=akDgI19-wZ3Wb_pw) | [Download Sprint 1 Planning Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/sprint%201%20planing%20vedio%20(1).mp4)
 
+#### Sprint 2 Planning (Recording)
+- [Watch Sprint 2 Planning Video on YouTube](https://youtu.be/cnR8WR39EY0?si=WievrZO27k4ntTX6) | [Download Sprint 2 Planning Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/sprint%201%20planing%20vedio%20(1).mp4)
 ---
 
 ### Retrospectives
