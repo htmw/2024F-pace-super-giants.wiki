@@ -132,8 +132,8 @@ An overview of how you are going to implement this project goes here
 # Final Artifacts
 
 ## Final MVP Demo
-- [Watch MVP Demo Video](https://www.youtube.com/watch?v=link_to_video)
-- [Download MVP Demo Video](https://github.com/htmw/2024F-pace-super-giants/blob/main/mvp_demo.mp4)
+- [Watch MVP Demo Video](https://youtu.be/7gDQcsbOHjc?si=I14oeviC_fC7tMlC)
+- [Download MVP Demo Video](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise%20sprint%203(live%20demo).mp4)
 
 ## Application Manuals
 
@@ -172,10 +172,10 @@ An overview of how you are going to implement this project goes here
 1d. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-pace-super-giants/tree/main/Code)
 
 #### Sprint 3
-1. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=Bpyq-Emhzzg) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise%20sprint%202(ppt%20presentation).mp4">Download Deliverable 3 Presentation Video</a>  
-1a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%202.pdf)  
-1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%202%20(1).pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>  
-1c. [Watch Demo on YouTube](https://youtu.be/CBfZ4fR1I5k?si=7GjiTsfSEPHT7O7m) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/demo%20video.mp4">Download Demo Video</a>  
+1. [Watch Deliverable 3 Presentation Video](https://youtu.be/20UgnvwdGfo?si=iSw0Tw8B_I8WlFJm) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise%20sprint%202(ppt%20presentation).mp4">Download Deliverable 3 Presentation Video</a>  
+1a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%203.pdf)  
+1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>  
+1c. [Watch Demo on YouTube](https://youtu.be/7gDQcsbOHjc?si=I14oeviC_fC7tMlC) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise%20sprint%203(live%20demo).mp4">Download Demo Video</a>  
 1d. [Link to Sprint 3 Source Code](https://github.com/htmw/2024F-pace-super-giants/tree/main/Code)
 
 ---
