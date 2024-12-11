@@ -138,7 +138,7 @@ An overview of how you are going to implement this project goes here
 ## Application Manuals
 
 ### User Manual
-- [View User Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.docx)
+- [View User Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/User%20Manual%20for%20DineWise.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/User%20Manual%20for%20DineWise.docx)
 
 ### Deployment Manual
 - [View Deployment Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/deploymemt%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/deploymemt%20Manual.docx)
