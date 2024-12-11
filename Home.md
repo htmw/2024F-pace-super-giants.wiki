@@ -141,13 +141,13 @@ An overview of how you are going to implement this project goes here
 - [View User Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.docx)
 
 ### Deployment Manual
-- [View Deployment Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/deployment_manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/deployment_manual.docx)
+- [View Deployment Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/deploymemt%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/deploymemt%20Manual.docx)
 
 ### API Documentation
-- [View API Documentation as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/api_doc.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/api_doc.docx)
+- [View API Documentation as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/api%20documentation.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/api%20documentation%20(1).docx)
 
 ### Technical Paper
-- [View Technical Paper as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.docx)
+- [View Technical Paper as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise%20technical%20paper.docx)
 
 
 ### Presentations (Sprint Reviews)
@@ -172,7 +172,7 @@ An overview of how you are going to implement this project goes here
 1d. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-pace-super-giants/tree/main/Code)
 
 #### Sprint 3
-1. [Watch Deliverable 3 Presentation Video](https://youtu.be/20UgnvwdGfo?si=iSw0Tw8B_I8WlFJm) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise%20sprint%202(ppt%20presentation).mp4">Download Deliverable 3 Presentation Video</a>  
+1. [Watch Deliverable 3 Presentation Video](https://youtu.be/20UgnvwdGfo?si=iSw0Tw8B_I8WlFJm) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise%20sprint%203(presentation)%20(1).mp4">Download Deliverable 3 Presentation Video</a>  
 1a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%203.pdf)  
 1b. <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/DineWise%20Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>  
 1c. [Watch Demo on YouTube](https://youtu.be/7gDQcsbOHjc?si=I14oeviC_fC7tMlC) | <a id="raw-url" href="https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dinewise%20sprint%203(live%20demo).mp4">Download Demo Video</a>  
@@ -202,7 +202,7 @@ An overview of how you are going to implement this project goes here
 - [Watch Sprint 2 Planning Video on YouTube](https://youtu.be/cnR8WR39EY0?si=WievrZO27k4ntTX6) | [Download Sprint 2 Planning Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/sprint%201%20planing%20vedio%20(1).mp4)
 
 #### Sprint 3 Planning (Recording)
-- [Watch Sprint 3 Planning Video on YouTube](https://youtu.be/cnR8WR39EY0?si=WievrZO27k4ntTX6) | [Download Sprint 3 Planning Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/sprint%201%20planing%20vedio%20(1).mp4)
+- [Watch Sprint 3 Planning Video on YouTube](https://youtu.be/eWdUhz2HCe0?si=VkQfLwfVHofsRak3) | [Download Sprint 3 Planning Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/sprint%203%20planing.mp4)
 ---
 
 ### Retrospectives
@@ -217,7 +217,7 @@ An overview of how you are going to implement this project goes here
 - [Watch Sprint 2 Retrospective Video on YouTube](https://youtu.be/qWLeBAPLVx4?si=IX8WSoNRe73z-yH-) | [Download Retrospective Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dine%20Wise%20(Retrospective%202).mp4)
 
 #### Sprint 3 Retrospectives (Recording)
-- [Watch Sprint 3 Retrospective Video on YouTube](https://youtu.be/qWLeBAPLVx4?si=IX8WSoNRe73z-yH-) | [Download Retrospective Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Dine%20Wise%20(Retrospective%202).mp4)
+- [Watch Sprint 3 Retrospective Video on YouTube](https://youtu.be/PiIoAbZCpUg?si=ox2vdyYHtE2gU9L8) | [Download Retrospective Video from GitHub](https://github.com/htmw/2024F-pace-super-giants/blob/main/Documentations/Retrospective.mp4)
 ---
 
 ### Team Working Agreement
